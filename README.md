@@ -6,10 +6,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="About Me"/>
 
-- 🌱 Building web apps with **TypeScript**, **React** & **Next.js**
-- 📊 Exploring **data science & machine learning** with Python
-- 🔌 Tinkering with **Arduino & IoT**
-- 🤝 Part of **ICLabs-WEB-2025** · **Final-PBO-2024** · **TUBES-CA-25**
+<img src="assets/about.svg" width="100%" alt="Building web apps with TypeScript, React & Next.js · Exploring data science & machine learning with Python · Tinkering with Arduino & IoT · Part of ICLabs-WEB-2025, Final-PBO-2024, TUBES-CA-25"/>
 
 <br/>
 
