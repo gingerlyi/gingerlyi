@@ -59,6 +59,8 @@ def card(x, y, w, h, s, fill):  # rectangle with stepped pixel corners
 
 
 def T(x, y, s, size, fill, anchor="start", extra=""):
+    if size < 22:  # Pixelify blurs C into O at small sizes; VT323 stays legible (needs ~1.35x size)
+        size, extra = round(size * 1.35), extra + ' class="s"'
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" text-anchor="{anchor}" {extra}>{esc(s)}</text>'
 
 
@@ -233,9 +235,10 @@ def render(u, avatar_uri):
     if not top:
         o.append(T(530, 620, "No public language data yet", 14, C["muted"]))
 
-    font = base64.b64encode(open(os.path.join(HERE, "pixelify.woff"), "rb").read()).decode()
-    css = (f"@font-face{{font-family:P;src:url(data:font/woff;base64,{font}) format('woff')}}"
-           "text{font-family:P,monospace}.g{shape-rendering:geometricPrecision}"
+    b64 = lambda n: base64.b64encode(open(os.path.join(HERE, n), "rb").read()).decode()
+    css = (f"@font-face{{font-family:P;src:url(data:font/woff;base64,{b64('pixelify.woff')}) format('woff')}}"
+           f"@font-face{{font-family:V;src:url(data:font/woff;base64,{b64('vt323.woff')}) format('woff')}}"
+           "text{font-family:P,monospace}.s{font-family:V,monospace}.g{shape-rendering:geometricPrecision}"
            f".ring{{animation:ring 1.4s ease-out both}}@keyframes ring{{from{{stroke-dasharray:0 100}}}}"
            f".rank{{animation:rank 1.6s ease-out both}}@keyframes rank{{from{{stroke-dasharray:0 100}}}}"
            ".draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2s ease-out .2s forwards}"
