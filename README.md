@@ -22,10 +22,7 @@
 <img src="assets/h-stats.svg?v=2" width="100%" alt="GitHub Stats"/>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gingerlyi&show_icons=true&count_private=true&rank_icon=github&border_color=ffd23f&border_radius=4&bg_color=161b33&title_color=ffd23f&icon_color=7cc6ff&text_color=e8e6f5&ring_color=ffd23f" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gingerlyi&layout=compact&langs_count=8&border_color=ffd23f&border_radius=4&bg_color=161b33&title_color=ffd23f&text_color=e8e6f5" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=gingerlyi&border=ffd23f&border_radius=4&background=161b33&ring=ffd23f&fire=ffd23f&currStreakNum=fff4e0&sideNums=fff4e0&currStreakLabel=7cc6ff&sideLabels=7cc6ff&dates=8f93b8&stroke=2c335e" />
+  <img src="https://raw.githubusercontent.com/gingerlyi/gingerlyi/output/dashboard.svg" width="100%" alt="GitHub stats dashboard"/>
 </div>
 
 <br/>

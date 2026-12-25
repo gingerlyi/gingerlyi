@@ -1,4 +1,4 @@
-name: generate snake
+name: generate snake & dashboard
 
 on:
   schedule:
@@ -14,6 +14,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      - name: render stats dashboard
+        run: python3 .github/scripts/dashboard.py dist/dashboard.svg ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
