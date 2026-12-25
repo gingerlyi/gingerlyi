@@ -10,7 +10,7 @@ C = dict(bg="#161b33", panel="#1f2547", line="#2c335e", yel="#ffd23f", sky="#7cc
          cream="#fff4e0", text="#e8e6f5", muted="#8f93b8", heat=["#2c335e", "#5a4b1e", "#8f7424", "#c9a22c", "#ffd23f"])
 
 QUERY = """query($login:String!){user(login:$login){name login avatarUrl(size:240) bio company location
-followers{totalCount} following{totalCount} allRepos:repositories(ownerAffiliations:OWNER){totalCount}
+followers{totalCount} following{totalCount} pullRequests{totalCount} issues{totalCount} allRepos:repositories(ownerAffiliations:OWNER){totalCount}
 repositories(ownerAffiliations:OWNER,isFork:false,first:100){nodes{stargazerCount
  languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}}
 contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions
