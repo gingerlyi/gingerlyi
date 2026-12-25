@@ -22,7 +22,7 @@
 <img src="assets/h-stats.svg?v=2" width="100%" alt="GitHub Stats"/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gingerlyi/gingerlyi/output/dashboard.svg" width="100%" alt="GitHub stats dashboard"/>
+  <img src="https://raw.githubusercontent.com/gingerlyi/gingerlyi/output/dashboard.svg?v=3" width="100%" alt="GitHub stats dashboard"/>
 </div>
 
 <br/>
